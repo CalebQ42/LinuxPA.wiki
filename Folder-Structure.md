@@ -7,7 +7,7 @@ LinuxPA
       - {Executables}
       - {App Name}.desktop (Not supported in v2)
       - {App Name}.{png,jpg,svg}
-      - .LinuxPA (Only present if .desktop file is missing)
+      - .LinuxPA
         - prefs.json
 ```
 NOTE: If multiple .desktop files are present in an app folder, each one will be made into a separate app.
